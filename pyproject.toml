@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuroscope"
+version = "0.1.0"
+description = "Prototype tool for clustering transformer neurons and browsing activations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Neuroscope Contributors"}]
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.35",
+    "scikit-learn>=1.3",
+    "typer>=0.9",
+    "streamlit>=1.28",
+]
+
+[project.urls]
+homepage = "https://example.com/neuroscope"
+repository = "https://github.com/example/neuroscope"
+
+[project.optional-dependencies]
+dev = ["black", "ruff"]
+
+[project.scripts]
+neuroscope = "neuroscope.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.package-data]
+neuroscope = ["examples/*.txt"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["neuroscope*"]

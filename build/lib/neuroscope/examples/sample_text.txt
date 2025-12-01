@@ -1,0 +1,4 @@
+Neuroscope is a prototype for exploring neurons inside transformer models.
+This sample text does not need to be long, but it should have multiple sentences.
+Clustering neurons by activation can surface interesting linguistic patterns.
+Use this file as a toy corpus when running the CLI for the first time.

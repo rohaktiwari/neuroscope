@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.35
+scikit-learn>=1.3
+typer>=0.9
+streamlit>=1.28
+
+[dev]
+black
+ruff

@@ -1,0 +1,2 @@
+[console_scripts]
+neuroscope = neuroscope.cli:main
